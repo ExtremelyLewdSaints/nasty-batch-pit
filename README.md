@@ -60,7 +60,7 @@ pip install -r requirements.txt
 chmod +x image_batch.py
 ```
 
-> **Rename note:** GitHub redirects `ExtremelyLewdSaints/Image-Batch-Processor` → `ExtremelyLewdSaints/nasty-batch-pit`.
+> **Rename note:** GitHub redirects `ExtremelyLewdSaints/Image-Batch-Processor` and `ExtremelyLewdSaints/nasty-batch-pit` → `ExtremelyLewdSaints/nasty-batch-pit`.
 
 ---
 
@@ -342,7 +342,7 @@ See `requirements.txt`.
 
 MIT — see [LICENSE](./LICENSE).
 
-Copyright (c) 2026 ExtremelyLewdSaints with assistance from [Grok (xAI)](./https://x.ai).
+Copyright (c) 2026 ExtremelyLewdSaints with assistance from [Grok (xAI)](https://x.ai).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
